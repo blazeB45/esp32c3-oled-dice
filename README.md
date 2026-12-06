@@ -1,5 +1,7 @@
 # Two animated dice on a 0.91" OLED with an ESP32-C3 SuperMini
 
+> **Full write-up:** [Two animated dice on a 0.91-inch OLED with an ESP32-C3 SuperMini: flat and 3D versions](https://esp32-lab.techmediaconsulting.com/projects/esp32-c3-oled-dice/) on ESP32 Lab: how the animation works and how the 3D dice are drawn on a 1-bit screen.
+
 Two dice are thrown on a 128x32 SSD1306 OLED, over and over: they slide in with an ease-out, tumble through random faces, bounce and land, and the sum is shown between them. Two versions share the same hardware:
 
 | Version | Sketch | Look |
@@ -39,3 +41,10 @@ A new throw starts about every 7 seconds (flat) or 6 seconds (3D).
 ## License
 
 MIT, see LICENSE.md.
+
+## More from ESP32 Lab
+
+- [ESP32-C3 SuperMini and AHT25: temperature and humidity to ThingSpeak with deep sleep](https://esp32-lab.techmediaconsulting.com/projects/esp32-c3-aht25-thingspeak/)
+- [ESP32-C3 SuperMini WiFi signal strength: measuring RSSI and fixing the weak antenna](https://esp32-lab.techmediaconsulting.com/projects/esp32-c3-supermini-wifi-signal-strength/)
+
+All projects: <https://esp32-lab.techmediaconsulting.com/>
