@@ -38,4 +38,4 @@ A new throw starts about every 7 seconds (flat) or 6 seconds (3D).
 
 ## License
 
-Choose a license (for example MIT) before publishing.
+MIT, see LICENSE.md.
